@@ -3,7 +3,7 @@
 # visitor's local calendar date. Add words (5 letters, lowercase) to the end of
 # the list to extend the rotation; reordering changes upcoming answers.
 epoch: "2026-01-01"      # day 0 of the rotation (YYYY-MM-DD)
-max_guesses: 6
+max_guesses: 5
 strict_guesses: false    # true = guesses must be in the word list below
 words:
   - blind

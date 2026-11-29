@@ -13,6 +13,10 @@ html.wordle-locked, html.wordle-locked body { overflow: hidden; }
   -webkit-backdrop-filter: blur(6px);
   backdrop-filter: blur(6px);
   transition: opacity 0.5s ease;
+  touch-action: manipulation; /* disables double-tap zoom */
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
 }
 .wordle-overlay.wordle-hide { opacity: 0; pointer-events: none; }
 
@@ -49,6 +53,7 @@ html.wordle-locked, html.wordle-locked body { overflow: hidden; }
   background: #818384; color: #fff;
   font: inherit; font-size: 0.9rem; font-weight: 600; text-transform: uppercase;
   cursor: pointer; padding: 0;
+  touch-action: manipulation;
 }
 .wordle-key-wide { flex: 1.6; max-width: 62px; font-size: 0.75rem; }
 .wordle-key.wordle-correct, .wordle-key.wordle-present, .wordle-key.wordle-absent { border: 0; }
