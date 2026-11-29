@@ -64,6 +64,10 @@ layout: default
     </div>
 </main>
 
+<link rel="stylesheet" href="{{ '/assets/css/wordle.css' | relative_url }}">
+<script>window.WORDLE_CONFIG = {{ site.data.wordle | jsonify }};</script>
+<script src="{{ '/assets/js/wordle.js' | relative_url }}"></script>
+
 <script>
 (function () {
     var feed = document.getElementById('post-feed');
