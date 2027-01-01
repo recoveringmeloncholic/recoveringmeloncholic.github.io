@@ -161,11 +161,20 @@ layout: default
         var linkByYear = {};
         navLinks.forEach(function (link) { linkByYear[link.dataset.year] = link; });
 
+        // Start on the latest year, on load and again when the landing veil lifts.
+        var selectLatestYear = function () {
+            navLinks.forEach(function (l, i) { l.classList.toggle('active', i === 0); });
+            navLinks[0].parentNode.parentNode.scrollLeft = 0; // the year bar scrolls sideways on phones
+        };
+        selectLatestYear();
+        window.addEventListener('veil:lifted', selectLatestYear);
+
         if ('IntersectionObserver' in window) {
             var spyObserver = new IntersectionObserver(function (entries) {
                 entries.forEach(function (entry) {
                     var link = linkByYear[entry.target.id];
-                    if (!link || !entry.isIntersecting) return;
+                    // Years not yet revealed have no height; they must not take the highlight.
+                    if (!link || !entry.isIntersecting || !entry.boundingClientRect.height) return;
                     navLinks.forEach(function (l) { l.classList.remove('active'); });
                     link.classList.add('active');
                 });

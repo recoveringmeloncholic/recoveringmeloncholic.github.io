@@ -17,13 +17,12 @@
   }
 
   function lift() {
-    try {
-      localStorage.setItem('veil_key', key);
-      location.reload(); // lets the page lay itself out while visible
-    } catch (e) {
-      document.documentElement.classList.add('unveiled');
-      window.dispatchEvent(new Event('resize'));
-    }
+    try { localStorage.setItem('veil_key', key); } catch (e) {} // stay unlocked next visit
+    document.documentElement.classList.add('unveiled');
+    input.blur(); // closes the phone keyboard
+    window.scrollTo(0, 0);
+    window.dispatchEvent(new Event('resize')); // re-measure now the page is visible
+    window.dispatchEvent(new Event('veil:lifted'));
   }
 
   // The keyword may follow other typing, so test every ending of what was typed.
