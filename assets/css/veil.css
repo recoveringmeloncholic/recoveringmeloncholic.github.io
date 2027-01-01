@@ -2,6 +2,67 @@
 html:not(.unveiled) body > :not(.veil):not(script) { display: none !important; }
 html.unveiled .veil { display: none; }
 
+.veil {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow-y: auto;
+  padding: 4vh 20px 20px;
+  background: #8d8d8d url('../images/landing-portrait.jpg') center bottom / cover no-repeat;
+  color: #1c1c1c;
+  font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+  text-align: center;
+}
+
+/* The note sits in the misty sky, above the dog and the boat. */
+.veil-note {
+  max-width: 34rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  text-shadow: 0 0 12px rgba(255, 255, 255, 0.9), 0 0 4px rgba(255, 255, 255, 0.8);
+  animation: veil-appear 2.5s ease both;
+}
+
+.veil-title {
+  margin-bottom: 14px;
+  font-size: clamp(1.6rem, 4.5vw, 2.3rem);
+  line-height: 1.2;
+  font-weight: 400;
+  font-style: italic;
+  color: #111;
+}
+
+.veil-note p { margin-bottom: 8px; }
+
+.veil-email {
+  color: #111;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.5);
+  overflow-wrap: anywhere;
+}
+
+.veil-email:hover,
+.veil-email:focus-visible { border-bottom-color: #000; }
+
+.veil-note .veil-sign {
+  margin-top: 12px;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #333;
+}
+
+@media (orientation: landscape) {
+  .veil {
+    align-items: flex-end;
+    padding-right: 5vw;
+    background-image: url('../images/landing-landscape.jpg');
+  }
+  .veil-note { max-width: 27rem; }
+}
+
 /* Invisible field so phones can bring up a keyboard */
 .veil-input {
   width: 100%;
@@ -11,81 +72,8 @@ html.unveiled .veil { display: none; }
   font-size: 16px;
 }
 
-.veil {
-  position: fixed;
-  inset: 0;
-  z-index: 2000;
-  display: flex;
-  overflow-y: auto;
-  padding: 24px;
-  background: radial-gradient(ellipse at 50% 20%, #1c2433 0%, #0c0f16 55%, #050608 100%);
-  color: #c9ced8;
-  font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
-  text-align: center;
-}
-
-/* Two layers of faint, slow rain */
-.veil-rain,
-.veil-rain::after {
-  position: fixed;
-  inset: -200px 0 0 0;
-  pointer-events: none;
-  background-image:
-    linear-gradient(transparent 60%, rgba(174, 194, 224, 0.28)),
-    linear-gradient(transparent 70%, rgba(174, 194, 224, 0.18));
-  background-size: 1px 90px, 1px 60px;
-  background-position: 20px 0, 55px 40px;
-  background-repeat: repeat;
-  -webkit-mask-image: repeating-linear-gradient(90deg, #000 0 1px, transparent 1px 47px);
-  mask-image: repeating-linear-gradient(90deg, #000 0 1px, transparent 1px 47px);
-  animation: veil-fall 5s linear infinite;
-}
-
-.veil-rain::after {
-  content: '';
-  inset: 0;
-  transform: translateX(23px);
-  animation-duration: 8s;
-  opacity: 0.6;
-}
-
-.veil-note {
-  position: relative;
-  margin: auto;
-  max-width: 34rem;
-  animation: veil-appear 2.5s ease both;
-}
-
-.veil-title {
-  margin-bottom: 28px;
-  font-size: clamp(2rem, 6vw, 3rem);
-  font-weight: 400;
-  font-style: italic;
-  color: #e6e9f0;
-}
-
-.veil-note p { margin-bottom: 16px; }
-
-.veil-email {
-  color: #aebfe0;
-  text-decoration: none;
-  border-bottom: 1px solid rgba(174, 191, 224, 0.4);
-  overflow-wrap: anywhere;
-}
-
-.veil-email:hover,
-.veil-email:focus-visible { color: #fff; border-bottom-color: #fff; }
-
-.veil-note .veil-sign {
-  margin-top: 40px;
-  font-size: 0.85rem;
-  font-style: italic;
-  color: #6f7889;
-}
-
-@keyframes veil-fall { to { transform: translateY(180px); } }
 @keyframes veil-appear { from { opacity: 0; transform: translateY(12px); } }
 
 @media (prefers-reduced-motion: reduce) {
-  .veil-rain, .veil-rain::after, .veil-note { animation: none; }
+  .veil-note { animation: none; }
 }
