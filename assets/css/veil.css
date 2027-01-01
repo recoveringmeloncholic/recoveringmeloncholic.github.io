@@ -12,7 +12,7 @@ html.unveiled .veil { display: none; }
   overflow-y: auto;
   padding: 4vh 20px 20px;
   background: #8d8d8d url('../images/landing-portrait.jpg') center bottom / cover no-repeat;
-  color: #1c1c1c;
+  color: #fff;
   font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
   text-align: center;
 }
@@ -22,7 +22,10 @@ html.unveiled .veil { display: none; }
   max-width: 34rem;
   font-size: 0.95rem;
   line-height: 1.5;
-  text-shadow: 0 0 12px rgba(255, 255, 255, 0.9), 0 0 4px rgba(255, 255, 255, 0.8);
+  height: max-content;
+  padding: 22px 24px 18px;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.6);
   animation: veil-appear 2.5s ease both;
 }
 
@@ -32,26 +35,26 @@ html.unveiled .veil { display: none; }
   line-height: 1.2;
   font-weight: 400;
   font-style: italic;
-  color: #111;
+  color: #fff;
 }
 
 .veil-note p { margin-bottom: 8px; }
 
 .veil-email {
-  color: #111;
+  color: #fff;
   text-decoration: none;
-  border-bottom: 1px solid rgba(0, 0, 0, 0.5);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
   overflow-wrap: anywhere;
 }
 
 .veil-email:hover,
-.veil-email:focus-visible { border-bottom-color: #000; }
+.veil-email:focus-visible { border-bottom-color: #fff; }
 
 .veil-note .veil-sign {
   margin-top: 12px;
   font-size: 0.85rem;
   font-style: italic;
-  color: #333;
+  color: #d0d0d0;
 }
 
 @media (orientation: landscape) {
@@ -60,7 +63,7 @@ html.unveiled .veil { display: none; }
     padding-right: 5vw;
     background-image: url('../images/landing-landscape.jpg');
   }
-  .veil-note { max-width: 27rem; }
+  .veil-note { max-width: 29rem; }
 }
 
 /* Invisible field so phones can bring up a keyboard */
