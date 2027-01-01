@@ -18,6 +18,13 @@ collections:
 comments:
   api_url: "https://script.google.com/macros/s/AKfycbz4CG1vHZFImeNxDeL5cCBz9rbu3GfUllPQLihbhQ0GsDUAXI7gq_T6ktcYrQORT_IwUw/exec"
 
+# Keyword that lifts the landing veil. Only its SHA-256 hash is stored here.
+# To change it, run this with your new keyword in lowercase and paste the result:
+#   printf '%s' 'your keyword' | shasum -a 256
+# Leave empty to disable.
+veil:
+  keyword_sha256: "39597e557729b58488a4529bf5f88cafed91ff67a31663f25a7303485ac6c0bb"
+
 # Exclude from processing
 exclude:
   - Gemfile

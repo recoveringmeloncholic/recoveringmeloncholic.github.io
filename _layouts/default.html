@@ -5,7 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% if page.title %}{{ page.title }} - {% endif %}{{ site.title }}</title>
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/veil.css' | relative_url }}">
     <meta name="description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}">
+    <script>
+        // Skip the veil for a browser that has already typed the current keyword.
+        try {
+            var veilKey = {{ site.veil.keyword_sha256 | jsonify }};
+            if (veilKey && localStorage.getItem('veil_key') === veilKey) {
+                document.documentElement.classList.add('unveiled');
+            }
+        } catch (e) {}
+    </script>
 </head>
     <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1J6QPDPEHQ"></script>
@@ -17,6 +27,8 @@
     gtag('config', 'G-1J6QPDPEHQ');
 </script>
 <body class="{% if page.layout == 'home' %}home-page{% endif %}">
+    {% include veil.html %}
+
     <nav class="top-nav">
         <div class="nav-container">
             <ul class="nav-left">
