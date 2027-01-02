@@ -3,6 +3,7 @@ layout: post
 title: "King Nothing!!"
 date: 2006-08-07 03:03:00 -0000
 image: assets/images/archive/2006-08-07-king-nothing.jpg
+visibility: public
 ---
 
 So I stumbled on this song.. "**Metallica - King nothing!**"  

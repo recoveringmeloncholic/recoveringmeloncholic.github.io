@@ -46,7 +46,7 @@ layout: default
                             <h2 class="post-card-title">{{ post.title }}</h2>
                         </header>
                         <p class="post-card-excerpt">
-                            {{ post.excerpt | strip_html | truncatewords: 30 }}
+                            {% include excerpt.html post=post words=30 %}
                         </p>
                         <footer class="post-card-meta">
                             <time datetime="{{ post.date | date_to_xmlschema }}">
@@ -161,13 +161,12 @@ layout: default
         var linkByYear = {};
         navLinks.forEach(function (link) { linkByYear[link.dataset.year] = link; });
 
-        // Start on the latest year, on load and again when the landing veil lifts.
+        // Start on the latest year.
         var selectLatestYear = function () {
             navLinks.forEach(function (l, i) { l.classList.toggle('active', i === 0); });
             navLinks[0].parentNode.parentNode.scrollLeft = 0; // the year bar scrolls sideways on phones
         };
         selectLatestYear();
-        window.addEventListener('veil:lifted', selectLatestYear);
 
         if ('IntersectionObserver' in window) {
             var spyObserver = new IntersectionObserver(function (entries) {

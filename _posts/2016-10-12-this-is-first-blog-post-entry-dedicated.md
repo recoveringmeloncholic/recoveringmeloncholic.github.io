@@ -3,6 +3,7 @@ layout: post
 title: "For my daughter"
 date: 2016-10-12 12:57:00 -0000
 image: assets/images/archive/2016-10-12-this-is-first-blog-post-entry-dedicated.jpg
+visibility: public
 ---
 
 This is the first blog post entry dedicated to my daughter. There are trinkets of scotch screaming my name from the bottom of the glass. This blog is like a forgotten past. I don't remember it. I don't use it as an outlet. But it is a part of me. Keeping the ritual alive, I am drunk and missing my solitary escape. And to honor the rituals Breakdown from Tantric has found itself in my  playlist.

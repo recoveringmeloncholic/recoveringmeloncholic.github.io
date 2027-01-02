@@ -3,6 +3,7 @@ layout: post
 title: "Swimming Pool"
 date: 2026-09-13 2:00:00 -0000
 image: assets/images/2026-09-13-swimming-pool.png
+visibility: public
 ---
 
 It was summer holidays, and I had a break from boarding school. I was staying at my cousin's place for a month or so. My mother and sister were visiting too, and the plan was for all of us to head back together.

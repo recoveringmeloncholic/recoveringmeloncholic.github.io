@@ -3,6 +3,7 @@ layout: post
 title: "Uncertainty"
 date: 2023-12-12 20:00:00 -0000
 image: assets/images/hope.jpeg
+visibility: public
 ---
 
 It is like a habit, just going back to the same place again and again to see if there is a message. Knowing very well that there might not be one. And when there isn't one, I try not to take it personally. Afterall this is what I asked for.

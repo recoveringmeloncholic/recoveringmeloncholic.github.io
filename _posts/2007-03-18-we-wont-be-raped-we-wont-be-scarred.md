@@ -3,6 +3,7 @@ layout: post
 title: "We won't be raped, we won't be scarred like that..."
 date: 2007-03-18 01:56:00 -0000
 image: assets/images/archive/2007-03-18-we-wont-be-raped-we-wont-be-scarred.jpg
+visibility: public
 ---
 
 Two lines of a song are ringing in my head, again and again and again....

@@ -3,6 +3,7 @@ layout: post
 title: "Forgotten"
 date: 2024-01-22 03:08:24 -0000
 image: assets/images/forgotten.jpg
+visibility: public
 ---
 
 I am sitting in a corner sipping a neat gin, wondering why am I doing that? It is very unlike me. I scan through the crowds to see if I can spot a counter with tonic or ginger ale. And then I spot her, standing with her arms around another man. Grinning and laughing heartily. For a moment I am ecstatic to see her and then my heart sinks. Unsure if I want to meet her when she is with someone, I am wishing that she doesn't see me. Before she does, I should find my way out of this crowd and find myself some quiet.  But right at that moment I see she is moving her gaze through the crowd. She looks at me as then continues to look across. I am puzzled and I back look at her. Once in a while I catch a sideward glance towards me but otherwise I see no sign of recognition. I feel heartbroken.

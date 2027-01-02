@@ -3,6 +3,7 @@ layout: post
 title: "Until I see you again"
 date: 2024-01-06 07:00:00 -0000
 image: assets/images/seeyouagain.jpeg
+visibility: public
 ---
 
 Just typing that title broke me down. I looked at myself in the mirror and questioned if it really mattered how I looked. Why do I care? No one else does. It may not be true, but in some ways it is.

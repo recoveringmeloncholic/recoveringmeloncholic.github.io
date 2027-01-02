@@ -3,6 +3,7 @@ layout: post
 title: "It's all over"
 date: 2006-03-24 05:22:00 -0000
 image: assets/images/archive/2006-03-24-its-all-over.jpg
+visibility: public
 ---
 
 *No post, just a song, that says it all...*

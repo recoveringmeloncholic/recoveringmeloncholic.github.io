@@ -3,6 +3,7 @@ layout: post
 title: "Forbidden love"
 date: 2024-01-25 12:54:32 -0000
 image: assets/images/forbiddenlove.png
+visibility: public
 ---
 
 I spent a big part of last two decades wandering alone in these dark alleys of my mind. Reminding myself that I am alone and there is nothing more difficult than to not have someone by your side to hold you when you need it. A decade and half later I have realised that I was wrong.

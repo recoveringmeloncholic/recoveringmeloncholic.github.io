@@ -3,6 +3,7 @@ layout: post
 title: "Whats my blogging style!!"
 date: 2006-03-21 05:05:00 -0000
 image: # TODO: no image in the original post — add one manually
+visibility: public
 ---
 
 **Your Blogging Type is Unique and Avant Garde**

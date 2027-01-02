@@ -3,6 +3,7 @@ layout: post
 title: "Evolution!"
 date: 2005-10-23 01:12:00 -0000
 image: assets/images/archive/2005-10-23-evolution.png
+visibility: public
 ---
 
 I am evolving!  

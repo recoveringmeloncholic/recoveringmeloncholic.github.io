@@ -3,6 +3,7 @@ layout: post
 title: "Imprints of time..."
 date: 2006-03-13 01:29:00 -0000
 image: assets/images/archive/2006-03-13-imprints-of-time.jpg
+visibility: public
 ---
 
 **Yippe! I killed the days, that could have killed me.**  

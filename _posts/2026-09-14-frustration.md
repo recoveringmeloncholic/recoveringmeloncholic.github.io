@@ -3,6 +3,7 @@ layout: post
 title: "Frustration"
 date: 2026-09-14 2:00:00 -0000
 image: assets/images/2026-09-14-frustration.png
+visibility: public
 ---
 
 I am so frustrated with my body right now. It's been more than 15 days since the symptoms started. The inflammation medication course is over, and I'm only on beta blockers now. My heart rate seems to have settled into a normal range, though I can't tell if that's the medicine or the fact that my T3 and T4 levels have come down along with the inflammation.

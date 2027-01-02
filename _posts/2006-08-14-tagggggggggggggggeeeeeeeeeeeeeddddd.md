@@ -3,6 +3,7 @@ layout: post
 title: "Tagggggggggggggggeeeeeeeeeeeeeddddd!!"
 date: 2006-08-14 13:50:00 -0000
 image: assets/images/archive/2006-08-14-tagggggggggggggggeeeeeeeeeeeeeddddd.jpg
+visibility: public
 ---
 
 Atta Boy! I have been tagged for second time in my sacredly puny life! :D and this time it's IRIS who has done the honour for me!!

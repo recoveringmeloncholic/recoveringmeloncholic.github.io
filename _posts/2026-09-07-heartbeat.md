@@ -3,6 +3,7 @@ layout: post
 title: "Heartbeat"
 date: 2026-09-07 3:00:00 -0000
 image: assets/images/2026-09-07-heartbeat.png
+visibility: public
 ---
 
 I finished my workout this morning with my hands shaking and a wave of anxiety creeping in, my heart pounding through my chest even though nothing about the session was meant to be intense. Something inside me was clearly getting worse. I sat with that thought for a few minutes, telling myself I'd had a full health check earlier this year, how much could really change in just a few months, but in the end decided a couple of thousand bucks wasn't worth gambling on an answer.

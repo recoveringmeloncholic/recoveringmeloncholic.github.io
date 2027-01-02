@@ -3,6 +3,7 @@ layout: post
 title: "A Life That Wasn't"
 date: 2025-10-22 8:17:00 -0000
 image: assets/images/lifethatwasnt.jpg
+visibility: public
 ---
 
 Today's post is about someone, whom I had not known or not kept in touch with. I had a neighbour when I was growing up. Someone of my mother's age. I remember, every night she would howl as her drunk husband would beat her up. Year after year, life delivered pain and anguish. Many years later when I had moved away from that place, I found out that in an <s>un</s>fortunate accident her drunk husband fell from a height and passed away while he was visitng someone. She had a son, and she pegged her hopes on him to reclaim a life that never was.

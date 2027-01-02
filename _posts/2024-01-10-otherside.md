@@ -3,6 +3,7 @@ layout: post
 title: "Other side"
 date: 2024-01-10 07:00:00 -0000
 image: assets/images/tide.jpg
+visibility: public
 ---
 
 >I have a feeling that I am drowning<br/>

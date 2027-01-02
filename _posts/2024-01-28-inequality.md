@@ -3,6 +3,7 @@ layout: post
 title: "Inequality"
 date: 2024-01-28 19:31:26 -0000
 image: assets/images/inequality.jpeg
+visibility: public
 ---
 
 There was always a certain inequality in the relationship. In my attempt to be a glassfrog I have created an inlet for the others to peep-in without being offered that luxury in return. Second guessing how someone I care about is doing, is hard. I end up projecting my current mood. Which can vary wildly with the time of the day. In absence of knowledge I assume the worst and do what I think I must.

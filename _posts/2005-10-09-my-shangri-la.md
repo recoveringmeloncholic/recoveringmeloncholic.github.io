@@ -3,6 +3,7 @@ layout: post
 title: "My Shangri-La"
 date: 2005-10-09 03:50:00 -0000
 image: assets/images/archive/2005-10-09-my-shangri-la.png
+visibility: public
 ---
 
 <u><strong>Kula shaker - Govinda</strong></u>  

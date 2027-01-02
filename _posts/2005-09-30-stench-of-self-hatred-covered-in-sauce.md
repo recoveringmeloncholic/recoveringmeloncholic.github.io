@@ -3,6 +3,7 @@ layout: post
 title: "Stench of self hatred covered in sauce of insanity..."
 date: 2005-09-30 05:07:00 -0000
 image: assets/images/archive/2005-09-30-stench-of-self-hatred-covered-in-sauce.png
+visibility: public
 ---
 
 As i walked down the road, **The galloping maniac** collided with an old tramp. I walked by **almost oblivious** to the chaos on roadside. All that I could think about was; which one is better for lunch; Chilly Corn Manchurian or Dry Corn Manchurian?? [sigh... whatever happend to the..]  

@@ -3,6 +3,7 @@ layout: post
 title: "Introspection"
 date: 2024-02-13 18:15:48 -0000
 image: assets/images/introspection.jpg
+visibility: public
 ---
 
 It has been a month since I started tracking my mood to build a better understanding of whether I am on a path of recovery yet or not. Looking at the data I would say that the verdict is still not clear. I do feel that a week back I was lot more neutral and ok, but suddenly the last few days or a week has been difficult. Maybe this is what peaks and troughs look like and over time they will flatten. If I look closely, I can see the upward and downward slopes somewhere between those points.

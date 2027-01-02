@@ -3,6 +3,7 @@ layout: post
 title: "So Whats My Story Today??"
 date: 2006-09-30 09:03:00 -0000
 image: assets/images/archive/2006-09-30-so-whats-my-story-today.jpg
+visibility: public
 ---
 
 *So what's my story today?*  

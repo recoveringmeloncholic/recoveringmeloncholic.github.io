@@ -3,6 +3,7 @@ layout: post
 title: "The stupid elf in me!"
 date: 2006-06-20 20:37:00 -0000
 image: assets/images/archive/2006-06-20-stupid-elf-in-me.jpg
+visibility: public
 ---
 
 "**So whatchya gonna do anyway? :)**"

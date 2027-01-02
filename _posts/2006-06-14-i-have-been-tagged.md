@@ -3,6 +3,7 @@ layout: post
 title: "I have been tagged!!"
 date: 2006-06-14 20:22:00 -0000
 image: assets/images/archive/2006-06-14-i-have-been-tagged.jpg
+visibility: public
 ---
 
 **AAaahhhhhh..... [Staggers towards the wall on right..]**

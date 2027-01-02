@@ -3,6 +3,7 @@ layout: post
 title: "Rebellion"
 date: 2026-08-14 14:00:00 -0000
 image: assets/images/2026-08-14-rebel.png
+visibility: public
 ---
 
 It was summer holidays. I was idling with my mom on a lazy Sunday afternoon. She was lying beside me, while I was buried in a comic book. I gave her a side glance and I could hear the thinking wheels in her head turning. This was a few days after the rebellious act that I did to save my sister from her wrath! I had misjudged, unfortunately. My mother suspected her of doing something unsavory and she was looking for proof. I trailed her quietly while she ransacked her cupboard. When she found a small paper buried in her journal, I figured she had found what she was looking for. I grabbed it before she could, and I tried to eat the paper. She poked her finger in my mouth and I bit her hard until she bled. At which point she unleashed one of her tight slaps and as I gaped, she fished the paper out. It was a cake recipe. So much for the rebellious act!

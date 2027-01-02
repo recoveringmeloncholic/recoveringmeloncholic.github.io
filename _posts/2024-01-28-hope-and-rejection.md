@@ -3,6 +3,7 @@ layout: post
 title: "Hope and rejection"
 date: 2024-01-28 06:11:38 -0000
 image: assets/images/hope-and-rejection.jpeg
+visibility: public
 ---
 
 I have been feeling guilty, and so I know I did something wrong. It is simply cruel to scratch the wounds and keep them fresh, of your own and those of others. I can't believe in moments of desperation I became so eccentric that I started hurting people I love. This is unacceptable and I feel terrible. I deserved to be locked away so that I stop hurting people around me.

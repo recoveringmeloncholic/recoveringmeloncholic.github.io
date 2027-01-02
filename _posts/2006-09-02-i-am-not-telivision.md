@@ -3,6 +3,7 @@ layout: post
 title: "I am not a telivision...!!"
 date: 2006-09-02 15:07:00 -0000
 image: assets/images/archive/2006-09-02-i-am-not-telivision.jpg
+visibility: public
 ---
 
 Yes..I am not a telivision.  

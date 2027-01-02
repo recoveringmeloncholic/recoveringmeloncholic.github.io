@@ -1,0 +1,14 @@
+<dialog class="unlock-modal" id="unlock-modal" data-key="{{ site.veil.keyword_sha256 }}" aria-labelledby="unlock-title">
+    <form class="unlock-form" id="unlock-form">
+        <h2 id="unlock-title">Enter the passphrase</h2>
+        <p>Don&rsquo;t have one? You can ask for it by writing to
+            <a href="mailto:me@belligerent-buffoon.com?subject=Passphrase%20request">me@belligerent-buffoon.com</a>.</p>
+        <input type="password" id="unlock-input" autofocus aria-label="Passphrase" autocomplete="off" autocapitalize="off" spellcheck="false" required>
+        <p class="unlock-error" id="unlock-error" role="alert"></p>
+        <div class="unlock-actions">
+            <button type="button" class="unlock-cancel" id="unlock-cancel">Cancel</button>
+            <button type="submit" class="unlock-button">Unlock</button>
+        </div>
+    </form>
+</dialog>
+<script src="{{ '/assets/js/unlock.js' | relative_url }}" defer></script>

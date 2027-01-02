@@ -3,6 +3,7 @@ layout: post
 title: "Dedication to complete stranger!"
 date: 2006-03-14 22:25:00 -0000
 image: assets/images/archive/2006-03-14-dedication-to-complete-stranger.jpg
+visibility: public
 ---
 
 Dedication to a stranger, who turns out be the only one, to hold you up continiously and selflessly; in desserted hour; when you should have counted on friends! :D  

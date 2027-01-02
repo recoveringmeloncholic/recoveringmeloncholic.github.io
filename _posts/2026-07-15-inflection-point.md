@@ -3,6 +3,7 @@ layout: post
 title: "Inflection Point"
 date: 2026-07-15 23:00:00 -0000
 image: assets/images/falling-dream.png
+visibility: public
 ---
 
 This entry is about the inflection point in my life. Regurgitating the day, that had a ripple effect on my life forever. 

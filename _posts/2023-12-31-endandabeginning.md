@@ -3,6 +3,7 @@ layout: post
 title: "The end and a beginning"
 date: 2023-12-31 07:00:00 -0000
 image: assets/images/endAndBeginning.png
+visibility: public
 ---
 
 It is new years eve. Honestly, I have never cared about them and this one isn't any more special. I want this day to be as uneventful as possible. I want my life to be boring for a while.

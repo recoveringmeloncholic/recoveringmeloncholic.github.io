@@ -3,6 +3,7 @@ layout: post
 title: "High Hopes"
 date: 2026-10-23 2:00:00 -0000
 image: assets/images/2026-10-23-high-hopes.png
+visibility: public
 ---
 
 Sitting here, suddenly thinking about 2004. I'd just started my first job. I'd catch a bus at 7 am sharp, and the ride to office would take 90 minutes or more some days. I'd walk in around 8:30 am, onto a floor that was a maze of cubicles ringed by tinted glass, letting in blue and white light, big enough to seat at least 200 people. I'd be completely alone up there. The tube lights would still be off, the whole floor sitting in a kind of half-dark, light bleeding in only along the edges through the glass. Walking to my workstation, I could hear my own footsteps echo back at me.

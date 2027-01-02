@@ -3,6 +3,7 @@ layout: post
 title: "Self Denial!"
 date: 2007-03-03 11:12:00 -0000
 image: assets/images/archive/2007-03-03-self-denial.jpg
+visibility: public
 ---
 
 Today is a very special day. And yet every day in life is special. It's just upto us, how we live it?  

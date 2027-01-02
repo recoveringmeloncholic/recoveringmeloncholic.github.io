@@ -3,6 +3,7 @@ layout: post
 title: "Incoherency of a glass"
 date: 2007-04-10 08:53:00 -0000
 image: assets/images/archive/2007-04-10-incoherency-of-glass.jpg
+visibility: public
 ---
 
 I know that this glass of intoxicating liqour will get me through only "one more" night. While there are many to fathom. Yet, the sense of uletrior has just abandoned my imagination. I am not living for today, and yet I don't care about tomorrow. I am not sure, if I am even living. I have become one of those turing machines, which just goes on and one and on.. There is no aim, there is no dream..

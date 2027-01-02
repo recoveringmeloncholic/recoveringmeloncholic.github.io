@@ -3,6 +3,7 @@ layout: post
 title: "Whimsical"
 date: 2026-09-28 2:00:00 -0000
 image: assets/images/2026-09-28-whimsical.png
+visibility: public
 ---
 
 Rereading my last entry, I noticed something; in decades of writing here, that was the first time I instinctively wrote a poem from someone else's perspective. My imagination of what she might say, of course, but still. This place has always been built to leverage hyperbole for my own suffering. I only caught that shift once I read it back as a reader, not as the person who wrote it.

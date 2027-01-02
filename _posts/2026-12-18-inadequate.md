@@ -3,6 +3,7 @@ layout: post
 title: "Inadequate"
 date: 2026-12-18 2:00:00 -0000
 image: assets/images/2026-12-18-inadequate.png
+visibility: public
 ---
 
 There are moments when I feel down, and moments when I feel I am not doing enough. But there are very few moments when I feel inadequate, when I feel I am simply not enough to do something. The last 24 hours have been like that. The same feelings keep running through my head. Imposter syndrome. Everyone keeps giving me pep talks and telling me good things that don't matter. And underneath it all is a quiet suspicion that I have hit the ceiling of my capability.

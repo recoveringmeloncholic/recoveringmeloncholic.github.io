@@ -3,6 +3,7 @@ layout: post
 title: "Disruption"
 date: 2026-09-27 2:00:00 -0000
 image: assets/images/2026-09-27-disruption.png
+visibility: public
 ---
 
 Poets have long romanticized how moths are drawn to light even when it costs them their life, wrapping their deaths in tales of madness and love. Science disagrees. Moths are drawn to light because artificial light disrupts their natural navigation system. They evolved to fly in a straight line using the distant moon and stars as a fixed reference. When a much closer artificial light enters the picture, it confuses that system entirely, and they lose their sense of direction, spiraling into the very thing that's killing them.

@@ -3,6 +3,7 @@ layout: post
 title: "Creativity"
 date: 2026-08-15 14:00:00 -0000
 image: assets/images/2026-08-15-creativity.png
+visibility: public
 ---
 
 I was maybe 14 years old or so. A hot summer afternoon, there was no electricity. So I was as usual lying on a bed in the verandah and racking my brain for something to occupy my time. My most natural recourse was books. Unfortunately, I had read most of the interesting ones, some of them multiple times. However, I decided to sift through the collection one more time. 

@@ -3,6 +3,7 @@ layout: post
 title: "It's been such a long, long time"
 date: 2011-05-24 04:37:00 -0000
 image: assets/images/archive/2011-05-24-wow-its-been-such-long-long-time.jpg
+visibility: public
 ---
 
 Wow, it's been such a long long time. So many things in life are cyclic just like seasons; for instance depression. I didn't think for a long time I'd come here and write my heart out. This is my place, dumping ground. I am devoid of any alcohol, craving for it though and song in my ear is one of the old ones, "I Miss you by Blink 182".

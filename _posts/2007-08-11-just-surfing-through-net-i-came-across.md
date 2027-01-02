@@ -3,6 +3,7 @@ layout: post
 title: "Orb that brought it all back today!"
 date: 2007-08-11 09:58:00 -0000
 image: assets/images/archive/2007-08-11-just-surfing-through-net-i-came-across.jpg
+visibility: public
 ---
 
 Just surfing through net; I came across this snap. Look at this guy. Do you notice that small bottle at his feet? :) This is not me; but then he is still so much me. Stranded and left behind; he is the one who refuses to keep up with the pace of life and people because he lives in his own rhythm.

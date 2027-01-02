@@ -3,6 +3,7 @@ layout: post
 title: "Forgiveness, is not one of my virtue!"
 date: 2006-10-31 10:19:00 -0000
 image: assets/images/archive/2006-10-31-forgiveness-is-not-one-of-my-virtue.jpg
+visibility: public
 ---
 
 For days I was waiting that I would come back here. Same desolated blog, that cries of nothing but exaggerated agony of a sane mind, which longs for insanity and irrationalism. It's been a long break. It's been a decent vacation and yet, all in all, I am back to here. The blog/place that I decided to abandoned long back. I guess, we just can't run away from ourselves.. isn't it?

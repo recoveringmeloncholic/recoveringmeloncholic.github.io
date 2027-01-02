@@ -3,6 +3,7 @@ layout: post
 title: "Bottle Of Alcohol...."
 date: 2006-03-18 01:16:00 -0000
 image: assets/images/archive/2006-03-18-bottle-of-alcohol.jpg
+visibility: public
 ---
 
 Sometimes I wonder, that some of my friends have it all. All that someone can ever want in life. Ears that would listen, when they have to crib about life. Numbers that they can dial, when walls close in. Hands that they can clutch, when in dispair. Contagious smiles, that would seem to work always. Eyes, that would speak of their own pain; shared in its own way. And then I look at myself. Probably I don't have right people for friends. Or probably I am just stuck in a wrong world.  

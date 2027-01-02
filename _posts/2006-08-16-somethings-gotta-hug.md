@@ -3,6 +3,7 @@ layout: post
 title: "Something's gotta hug..."
 date: 2006-08-16 09:36:00 -0000
 image: assets/images/archive/2006-08-16-somethings-gotta-hug.jpg
+visibility: public
 ---
 
 Been one of those drudgingly slow days. Just dragging the remains along. Deprived of will and energy. Ripped off, of love and sanity. Feeling just the way you feel, in "wet socks" on a chilly day. Sick, insecure and helpless. And all that it takes to set you back on track, is "One Hug".  

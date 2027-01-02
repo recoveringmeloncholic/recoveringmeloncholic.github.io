@@ -3,6 +3,7 @@ layout: post
 title: "Deserting"
 date: 2026-10-15 2:00:00 -0000
 image: assets/images/2026-10-15-deserting.png
+visibility: public
 ---
 
 I don't know what it is with my mind and my dad lately. I slept early last night, out by around 9:45 pm after not getting enough sleep the night before. I woke up around 4:30 am, pulled out of a dream so vivid it left me genuinely anxious. Couldn't go to sleep after.

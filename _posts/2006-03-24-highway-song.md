@@ -3,6 +3,7 @@ layout: post
 title: "Highway Song"
 date: 2006-03-24 23:28:00 -0000
 image: assets/images/archive/2006-03-24-highway-song.jpg
+visibility: public
 ---
 
 Each passing day is so fucked up in it's own way, that I often wonder, "How can my life be ever monotonous!" :| sigh.. Just another bad day. Would be glad to crawl through.

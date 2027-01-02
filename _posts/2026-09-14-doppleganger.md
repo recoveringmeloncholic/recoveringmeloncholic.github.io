@@ -3,6 +3,7 @@ layout: post
 title: "Doppleganger"
 date: 2026-09-14 4:00:00 -0000
 image: assets/images/2026-09-14-doppleganger.png
+visibility: public
 ---
 
 For a while I ran an AI-generated profile picture. It smoothed over a few key details: my chipped tooth (well, teeth now, since I chipped a second one on a guava seed), the mole on my chin, and a handful of other small imperfections.

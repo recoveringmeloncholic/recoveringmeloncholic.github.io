@@ -3,6 +3,7 @@ layout: post
 title: "Irrational"
 date: 2024-02-16 16:17:05 -0000
 image: assets/images/irrational.jpeg
+visibility: public
 ---
 
 I am out there somewhere. But not here. I have become so nervous about the weekends, that I go and numb myself with liquor even before they fully kick in. I finished a bottle of wine and ate a whole of pizza.

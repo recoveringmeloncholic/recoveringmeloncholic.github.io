@@ -3,6 +3,7 @@ layout: post
 title: "Unfortunately, I am back..."
 date: 2006-05-11 20:54:00 -0000
 image: assets/images/archive/2006-05-11-unfortunately-i-am-back.jpg
+visibility: public
 ---
 
 Guess what?? I am back..  

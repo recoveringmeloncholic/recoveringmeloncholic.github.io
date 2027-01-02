@@ -3,6 +3,7 @@ layout: post
 title: "Dedicated to ME!!!!!!!!"
 date: 2006-07-12 20:54:00 -0000
 image: assets/images/archive/2006-07-12-dedicated-to-me.jpg
+visibility: public
 ---
 
 Hey! I got a song dedicated to me!! It's so amazing. "Why Worry By Dire Straits". Am in love with this song already! Guess who dedicated it to me!!???

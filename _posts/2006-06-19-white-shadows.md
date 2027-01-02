@@ -3,6 +3,7 @@ layout: post
 title: "White Shadows!"
 date: 2006-06-19 20:59:00 -0000
 image: assets/images/archive/2006-06-19-white-shadows.jpg
+visibility: public
 ---
 
 Lull mornings and prevailing void. Scorn tipping through the muted air. Thoughts from past sparking in spheres around my cerebrum, I can feel my head itching and complaining. Yet, I just drag myself along with the ticking of clock. Each tick sounds like a gong, because I know what might be coming and yet, each tick, is sound of christmas bell, because I am more near to end.  

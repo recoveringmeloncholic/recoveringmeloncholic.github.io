@@ -3,6 +3,7 @@ layout: post
 title: "Lessons of life.."
 date: 2005-09-30 05:24:00 -0000
 image: assets/images/archive/2005-09-30-lessons-of-life.png
+visibility: public
 ---
 
 Sometimes, life isn't any better than "crack". You feel inordinately high, but you know slowly it's killing you inside.

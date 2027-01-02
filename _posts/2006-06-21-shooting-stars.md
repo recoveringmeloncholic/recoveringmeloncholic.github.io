@@ -3,6 +3,7 @@ layout: post
 title: "Shooting Stars!"
 date: 2006-06-21 21:09:00 -0000
 image: assets/images/archive/2006-06-21-shooting-stars.jpg
+visibility: public
 ---
 
 Wake up everyday to be your own inspiration  

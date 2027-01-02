@@ -3,6 +3,7 @@ layout: post
 title: "Winter Nights"
 date: 2026-12-28 4:00:00 -0000
 image: assets/images/2026-12-28-winter-nights.png
+visibility: public
 ---
 
 Last night, after a long day, I was on the cusp of sleep when I remembered a feeling, and a time, that I had completely forgotten.

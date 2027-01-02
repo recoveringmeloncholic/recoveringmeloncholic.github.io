@@ -3,6 +3,7 @@ layout: post
 title: "Who is feeding me?"
 date: 2006-06-29 08:37:00 -0000
 image: assets/images/archive/2006-06-29-who-is-feeding-me.jpg
+visibility: public
 ---
 
 Restless nights are still better. Atleast you stick to that pillow and bed.  

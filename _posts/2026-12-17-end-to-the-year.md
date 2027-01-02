@@ -3,6 +3,7 @@ layout: post
 title: "End Of Year"
 date: 2026-12-17 2:00:00 -0000
 image: assets/images/2026-12-17-end-of-year.png
+visibility: public
 ---
 
 I have been keeping away from this place for a while. It is not for lack of things to write. There are a few unpublished entries sitting right here. I just lost the will to finish them midway. How many times can I whine about the same thing? Even I am tired of myself.

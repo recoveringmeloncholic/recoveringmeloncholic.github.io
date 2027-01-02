@@ -3,6 +3,7 @@ layout: post
 title: "No more surprises!"
 date: 2006-11-22 07:45:00 -0000
 image: assets/images/archive/2006-11-22-no-more-surprises.jpg
+visibility: public
 ---
 
 Past is so vivid sometimes. It'll chase you, it'll knock you down and then sit on you ridiculing your luck!  

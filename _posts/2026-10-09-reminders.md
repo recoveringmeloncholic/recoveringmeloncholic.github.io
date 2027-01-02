@@ -3,6 +3,7 @@ layout: post
 title: "Reminders"
 date: 2026-10-09 2:00:00 -0000
 image: assets/images/2026-10-09-reminders.png
+visibility: public
 ---
 
 Woke up to the sound of waves. Today was a lot less chaotic than yesterday. The night before I left, I'd gone to see my dad, and his caretaker told me that he himself wasn't feeling well and needed to see a doctor. That put me in a tough spot: every booking for the trip was already locked in, I couldn't cancel on such short notice, and I also couldn't just leave my dad in unreliable hands, especially with the caretaker himself was unwell too. I took caretaker's temperature, gave him medicine. Looked like a viral infection. I told him to take his meds and turn in early.

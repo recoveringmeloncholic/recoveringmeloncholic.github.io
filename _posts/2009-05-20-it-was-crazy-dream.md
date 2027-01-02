@@ -3,6 +3,7 @@ layout: post
 title: "A dream mixups and randomness"
 date: 2009-05-20 19:40:00 -0000
 image: assets/images/archive/2009-05-20-it-was-crazy-dream.jpg
+visibility: public
 ---
 
 It was a crazy dream. It started somewhere, where my Mom wanted to get done with some ritual. Can't recall now however there came two giants to that place somehow. They were not real monsters, as they were not killing people; instead they were merely confused giant. They didn't know what to do. If I'd tell them to do something they'd over do it. We tried running around from them and telling several things. We tried many ways of getting rid of them. Eventually we made both of them fight together. And in that process someone pierced a rod through them and that was almost the end of it.

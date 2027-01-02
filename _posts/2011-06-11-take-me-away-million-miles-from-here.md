@@ -3,6 +3,7 @@ layout: post
 title: "Take me away, million miles from here"
 date: 2011-06-11 14:52:00 -0000
 image: assets/images/archive/2011-06-11-take-me-away-million-miles-from-here.jpg
+visibility: public
 ---
 
 It's lovely outside. Cool breeze and cloudy skies. My favorite. But I shielding myself behind a huge glass pane overlooking a busy crossing; abstaining from small pleasures of life. Why you ask? My wine glass won't come out with me and so here I am. :)

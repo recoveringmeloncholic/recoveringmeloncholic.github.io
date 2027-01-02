@@ -3,6 +3,7 @@ layout: post
 title: "Flimsy Line Of Smoke"
 date: 2006-03-06 03:18:00 -0000
 image: assets/images/archive/2006-03-06-flimsy-line-of-smoke.jpg
+visibility: public
 ---
 
 Sitting and staring at stupid screen. I look placid, serene and quite. That is on outside. Inside, I am fretting with each passing moment! I am literally running inside the walls of my screaming head and stumbling every second just to realize inevitable truth. She is gone. Yes.. This fucking close, and yet she is gone. Or almost gone.  

@@ -3,6 +3,7 @@ layout: post
 title: "Anger Management..."
 date: 2005-10-06 21:34:00 -0000
 image: assets/images/archive/2005-10-06-anger-management.jpg
+visibility: public
 ---
 
 **Arrgh...** [Song in ears :: wonderwall - oasis :: **feel nostalgic**] With all the anger still pented up inside, i am searching for a way to ooze out. Where..? Where?? I have already blasted of all the friends i could lay my sight upon. Sad.  

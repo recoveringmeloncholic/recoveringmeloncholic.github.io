@@ -3,6 +3,7 @@ layout: post
 title: "Hope scores over agony..."
 date: 2005-09-30 05:13:00 -0000
 image: assets/images/archive/2005-09-30-hope-scores-over-agony.png
+visibility: public
 ---
 
 I am tired of all the nonsense in life! But then who isn't? Moreover I always wanted to be different. Maybe this is my chance! :-)

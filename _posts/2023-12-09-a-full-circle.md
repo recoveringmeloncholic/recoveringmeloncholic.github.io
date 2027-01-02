@@ -3,6 +3,7 @@ layout: post
 title: "A full circle"
 date: 2023-12-9 18:00:00 -0000
 image: assets/images/afullcircle.jpeg
+visibility: public
 ---
 
 Months ago, I was in this city, fervently typing my heart out to you. It is a bit ironical that my next trip here has concluded our time together. Almost as if our life together has come a full circle.

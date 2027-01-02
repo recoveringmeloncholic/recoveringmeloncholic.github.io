@@ -3,6 +3,7 @@ layout: post
 title: "Stand up comedy"
 date: 2024-02-12 03:23:38 -0000
 image: assets/images/stand-up-comedy.jpg
+visibility: public
 ---
 
 I just dreamt about her whole night. The one I saw in the early hours stuck with me among the different ones that I saw.

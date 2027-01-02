@@ -3,6 +3,7 @@ layout: post
 title: "You are here!"
 date: 2016-05-29 04:15:00 -0000
 image: assets/images/archive/2016-05-29-you-are-here.jpg
+visibility: public
 ---
 
 It has been so long. My hands tremble because I am high and I am here after an eternity. I read and re-read my blogs but I know I have lost the art. I don't foster the guilt in my heart. I miss my past. I was watching The Office. It brings such memories or loneliness. Of being myself. I'd never like my daughter to know this side of me. She is the best thing to happen to me in this life. I love you baby! There is nothing important to me than you and your mom. Two decisions that I was so confused about but I made nevertheless. Best decisions ever.

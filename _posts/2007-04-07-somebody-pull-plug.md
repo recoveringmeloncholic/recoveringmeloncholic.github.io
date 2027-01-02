@@ -3,6 +3,7 @@ layout: post
 title: "Somebody Pull The Plug!"
 date: 2007-04-07 04:25:00 -0000
 image: assets/images/archive/2007-04-07-somebody-pull-plug.jpg
+visibility: public
 ---
 
 Long time eh..?  

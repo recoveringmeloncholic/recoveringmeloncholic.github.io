@@ -3,6 +3,7 @@ layout: post
 title: "Because in land of pigs, butcher is the king..."
 date: 2007-01-26 06:40:00 -0000
 image: assets/images/archive/2007-01-26-because-in-land-of-pigs-butcher-is-king.jpg
+visibility: public
 ---
 
 Just when I thought I was feeling low enough, I saw few guys chasing down a pig on busy road, apparently because he seemed to have somehow escaped from their deathly gallows.  

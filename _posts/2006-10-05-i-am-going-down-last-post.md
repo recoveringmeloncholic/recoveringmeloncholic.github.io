@@ -3,6 +3,7 @@ layout: post
 title: "-- I am going DOWN!!!! -- The Last Post"
 date: 2006-10-05 07:40:00 -0000
 image: assets/images/archive/2006-10-05-i-am-going-down-last-post.jpg
+visibility: public
 ---
 
 Boy, life is going so fast!!  

@@ -865,3 +865,65 @@ h1, h2, h3, p {
     font-size: 28px;
   }
 }
+
+/* Restricted entries */
+html:not(.unlocked) .when-unlocked,
+html.unlocked .when-locked { display: none !important; }
+
+.restricted-note {
+  margin: 32px 20px;
+  padding: 28px 24px;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  text-align: center;
+  color: var(--secondary-text-color);
+}
+
+.restricted-note p { margin-bottom: 14px; }
+
+.unlock-button,
+.unlock-cancel {
+  padding: 10px 20px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  font: inherit;
+  font-size: 0.9rem;
+  color: var(--text-color);
+  background: transparent;
+  cursor: pointer;
+}
+
+.unlock-button {
+  border-color: transparent;
+  background: linear-gradient(135deg, var(--gradient-start) 0%, var(--gradient-end) 100%);
+}
+
+.unlock-modal {
+  margin: auto;
+  width: min(26rem, calc(100vw - 32px));
+  padding: 28px 24px;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  color: var(--text-color);
+  background: #141414;
+}
+
+.unlock-modal::backdrop { background: rgba(0, 0, 0, 0.7); }
+
+.unlock-form h2 { font-size: 1.3rem; margin-bottom: 10px; }
+.unlock-form p { font-size: 0.9rem; color: var(--secondary-text-color); margin-bottom: 14px; }
+.unlock-form a { color: var(--text-color); overflow-wrap: anywhere; }
+
+.unlock-form input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  font-size: 16px;
+  color: var(--text-color);
+  background: var(--background-color);
+}
+
+.unlock-form .unlock-error { min-height: 1.5em; color: #f87171; margin-bottom: 8px; }
+.unlock-actions { display: flex; justify-content: flex-end; gap: 10px; }

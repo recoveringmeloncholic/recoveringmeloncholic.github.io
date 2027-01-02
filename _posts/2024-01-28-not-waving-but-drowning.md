@@ -3,6 +3,7 @@ layout: post
 title: "Not waving but drowning"
 date: 2024-01-28 18:51:24 -0000
 image: assets/images/wavingbutdrowning.jpeg
+visibility: public
 ---
 
 >Nobody heard him, the dead man,<br/>

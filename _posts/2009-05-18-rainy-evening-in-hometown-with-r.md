@@ -3,6 +3,7 @@ layout: post
 title: "Rainy evening in hometown with R."
 date: 2009-05-18 02:41:00 -0000
 image: assets/images/archive/2009-05-18-rainy-evening-in-hometown-with-r.jpg
+visibility: public
 ---
 
 It's a pity that I decided to start my dream diary so late in the day. I have forgotten most of the dream that I found myself in, for large part of today morning. I'll try to keep it as vivid as possible; I want to be able to recall it back when I need to in future. :)

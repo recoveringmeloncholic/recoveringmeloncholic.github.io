@@ -3,6 +3,7 @@ layout: post
 title: "Words, that made all the difference in my life."
 date: 2011-07-04 16:56:00 -0000
 image: assets/images/archive/2011-07-04-words-that-made-all-difference-in-my.jpg
+visibility: public
 ---
 
 I was there, doing a posting on Craiglist. I got responses and I think at least in my mind, I was hooking up with someone for a night. Absurdly I convinced myself it was ok. She would be ok with it.  

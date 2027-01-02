@@ -3,6 +3,7 @@ layout: post
 title: "Run and Scream!"
 date: 2006-07-11 00:56:00 -0000
 image: assets/images/archive/2006-07-11-run-and-scream.jpg
+visibility: public
 ---
 
 **How fast can you run?**

@@ -3,6 +3,7 @@ layout: post
 title: "The Century Of Depression!"
 date: 2007-01-15 07:04:00 -0000
 image: assets/images/archive/2007-01-15-century-of-depression.jpg
+visibility: public
 ---
 
 This is my 100th post! It has taken  almost two years or little less to reach this mark.  The time is significant but what is more significant, is the  evolution that this blog captures!  

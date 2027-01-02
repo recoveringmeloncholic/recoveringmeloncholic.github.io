@@ -3,6 +3,7 @@ layout: post
 title: "Hero of the day..."
 date: 2005-09-05 20:10:00 -0000
 image: assets/images/archive/2005-09-05-hero-of-day.png
+visibility: public
 ---
 
 > Song in ear ::: Hero of the day :: Metallica :: Feel bored  

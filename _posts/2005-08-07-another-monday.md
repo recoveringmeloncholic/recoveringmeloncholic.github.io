@@ -3,6 +3,7 @@ layout: post
 title: "Just Another Monday"
 date: 2005-08-07 18:00:00 -0000
 image: assets/images/monday.png
+visibility: public
 ---
 
 All the way to the office, trapped in traffic, my thoughts galloped off toward that unfamiliar side of myself — the one that keeps inventing stories, keeps rehearsing lives I haven't lived. Sometimes it scares me: what if I start hating her? Maybe that's what I've wanted all along.  

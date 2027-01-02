@@ -3,6 +3,7 @@ layout: post
 title: "Where did you go? Miss you so.."
 date: 2006-08-20 10:52:00 -0000
 image: assets/images/archive/2006-08-20-where-did-you-go-miss-you-so.jpg
+visibility: public
 ---
 
 **Song in Ears :: Fort Minor - Where did you go, I miss you so...**

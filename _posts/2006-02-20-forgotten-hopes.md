@@ -3,6 +3,7 @@ layout: post
 title: "Forgotten Hopes...."
 date: 2006-02-20 23:19:00 -0000
 image: assets/images/archive/2006-02-20-forgotten-hopes.jpg
+visibility: public
 ---
 
 Sometimes, life take you by the balls. It'll make sure, that even last drop of determination is squeezed out of you. And finally, when it relieves you of it's potent grip, you are just too dead to enjoy the euphoria of freedom and life.  

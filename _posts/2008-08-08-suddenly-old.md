@@ -3,6 +3,7 @@ layout: post
 title: "Suddenly Old."
 date: 2008-08-08 23:08:00 -0000
 image: assets/images/archive/2008-08-08-suddenly-old.jpg
+visibility: public
 ---
 
 It's ironical, really, how a hepatotoxic liquid which is cursed to wean reason and sense from our bodies; can sometimes pour so much life into it. It's been a long time of deprivation and desire. It's not a natural instinct to long for it; but it's a natural cycle that brings me back to it; and in this whole cycle I merely play the smallest part possible.

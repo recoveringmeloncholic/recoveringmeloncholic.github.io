@@ -3,6 +3,7 @@ layout: post
 title: "A visit to a big house"
 date: 2009-05-25 18:21:00 -0000
 image: assets/images/archive/2009-05-25-visit-to-big-house.jpg
+visibility: public
 ---
 
 It was a wierd wierd dreams, but then which ones are not? :)

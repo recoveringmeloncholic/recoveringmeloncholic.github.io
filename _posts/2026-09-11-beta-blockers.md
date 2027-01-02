@@ -3,6 +3,7 @@ layout: post
 title: "Beta Blockers"
 date: 2026-09-11 3:00:00 -0000
 image: assets/images/2026-09-11-beta-blockers.png
+visibility: public
 ---
 
 I was talking to my sister this morning and realized we've both been through the same thing. She had the same tests last year, possibly the same medication. Thank you, genetics. In a way this was inevitable. Better now than later.

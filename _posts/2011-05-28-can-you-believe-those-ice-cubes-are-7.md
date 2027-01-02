@@ -3,6 +3,7 @@ layout: post
 title: "Seven year old ice cubes"
 date: 2011-05-28 16:24:00 -0000
 image: assets/images/archive/2011-05-28-can-you-believe-those-ice-cubes-are-7.jpg
+visibility: public
 ---
 
 Can you believe those ice cubes are 7 years old brown. Jack, I hope you had a fulfilling life. I pretend to go on; with so many things; over so many years. I think; I have eventually learnt the tact to bury the irking conscious deep in my soul. I don't think, I just do it.

@@ -3,6 +3,7 @@ layout: post
 title: "14 musings of unusual morning!"
 date: 2006-06-18 19:33:00 -0000
 image: assets/images/archive/2006-06-18-14-musings-of-unusual-morning.jpg
+visibility: public
 ---
 
 1. Mind has declared a war with heart. I am tired.  

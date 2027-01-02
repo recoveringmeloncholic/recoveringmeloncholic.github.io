@@ -3,6 +3,7 @@ layout: post
 title: "Fish & Prawns"
 date: 2026-10-09 3:00:00 -0000
 image: assets/images/2026-10-09-fish-and-prawns.png
+visibility: public
 ---
 
 Had mackerel and prawns for lunch today, and it brought back all the love she used to pour into making them for me. Neither dish came close to how she used to make them, but they were good in their own right. I love eating both.

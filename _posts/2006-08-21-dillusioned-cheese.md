@@ -3,6 +3,7 @@ layout: post
 title: "The Dillusioned Cheese!"
 date: 2006-08-21 11:20:00 -0000
 image: assets/images/archive/2006-08-21-dillusioned-cheese.jpg
+visibility: public
 ---
 
 To [Illusion](http://randomscribblings83.blogspot.com/) and [Me](http://gappyappy.blogspot.com/)!  

@@ -3,6 +3,7 @@ layout: post
 title: "Liberated"
 date: 2025-10-29 14:00:00 -0000
 image: assets/images/liberated.jpg
+visibility: public
 ---
 
 I was sleep deprived for last few days. Was travelling for work and returning to home in cab. Cab rides, remind me of me talking to her. The long chats we use to have and the frivilous things we use to say. The tired mind and lonely soul got sucked into the whirlwhind of memories. 

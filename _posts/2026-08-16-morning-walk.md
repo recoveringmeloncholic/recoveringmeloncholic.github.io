@@ -3,6 +3,7 @@ layout: post
 title: "Morning Walk"
 date: 2026-08-16 8:00:00 -0000
 image: assets/images/2026-08-16-morning-walk.png
+visibility: public
 ---
 
 It's surprising how many of my memories come from summer vacations. I must have been around 7 or 8 years old — cousins from all over the country had descended on our hometown, and the whole house was buzzing with that particular vacation chaos.

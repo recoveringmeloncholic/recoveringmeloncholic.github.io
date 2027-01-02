@@ -3,6 +3,7 @@ layout: post
 title: "Just leave me alone!"
 date: 2006-06-21 20:29:00 -0000
 image: assets/images/archive/2006-06-21-just-leave-me-alone.jpg
+visibility: public
 ---
 
 **X-Man** :: &lt;*Sips Beer*>... "I got lime and orange for you, couldn't find raspberry flavor. They are in refrigirator. Drink, when you feel like".  

@@ -3,6 +3,7 @@ layout: post
 title: "All that i want to say today..."
 date: 2005-11-03 01:44:00 -0000
 image: assets/images/archive/2005-11-03-all-that-i-want-to-say-today.jpg
+visibility: public
 ---
 
 All that i want to say today, has been already said by "Coldplay".. in words put together so beautifully, that I can only try to be close enough to it.

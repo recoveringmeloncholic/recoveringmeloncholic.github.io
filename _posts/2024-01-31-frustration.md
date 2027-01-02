@@ -3,6 +3,7 @@ layout: post
 title: "Frustration"
 date: 2024-01-31 13:47:39 -0000
 image: assets/images/frustration.jpeg
+visibility: public
 ---
 
 My mind is possibly my arch-nemesis. Talking me up and cajoling to do nice things for self and telling me how I have everything under control. And then when a moment of frustration arrives, then completely flip its position and remind me how I am on this path to crash and burn. Bloody thing.

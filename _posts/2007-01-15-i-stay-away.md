@@ -3,6 +3,7 @@ layout: post
 title: "I stay away!"
 date: 2007-01-15 06:18:00 -0000
 image: assets/images/archive/2007-01-15-i-stay-away.jpg
+visibility: public
 ---
 
 Lost and lost again. Just purring engines, shutting off complete world of so called "civilization" from mine. Running in wilds of my own thoughts, I was franatically looking for depression and cure! I found both. One in dark corner of my room and one in gleaming expensive bottle of spirit.

@@ -3,6 +3,7 @@ layout: post
 title: "Song In Heart"
 date: 2025-10-25 13:17:00 -0000
 image: assets/images/song-in-heart.jpg
+visibility: public
 ---
 
 The sensor bell for his movement went off in the wee hours of the morning. I got up to help him and after helping him I found myself unable to go back to sleep. I ended up doomscrolling as usual. 

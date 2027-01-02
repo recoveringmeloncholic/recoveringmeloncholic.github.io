@@ -3,6 +3,7 @@ layout: post
 title: "So I stand alone. Still..."
 date: 2006-09-16 11:20:00 -0000
 image: assets/images/archive/2006-09-16-so-i-stand-alone-still.jpg
+visibility: public
 ---
 
 Slow Day.  

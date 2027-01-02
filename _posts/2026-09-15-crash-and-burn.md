@@ -3,6 +3,7 @@ layout: post
 title: "Crash and Burn"
 date: 2026-09-15 2:00:00 -0000
 image: assets/images/2026-09-15-crash-and-burn.png
+visibility: public
 ---
 
 I had a restless night. I couldn't fall asleep to start with, just twisting and turning in bed while my breathing took more effort than it should have. A few bathroom trips later, I finally drifted off sometime past midnight, and it took real work to get there. I woke up to my daughter calling out a bye on her way out the door, and the moment I opened my eyes I knew something was off. My breathing was harder, and I felt weak and tired.

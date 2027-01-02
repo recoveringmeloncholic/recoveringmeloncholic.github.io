@@ -3,6 +3,7 @@ layout: post
 title: "Seventy Seven"
 date: 2026-09-10 3:00:00 -0000
 image: assets/images/2026-09-10-seventy-seven.png
+visibility: public
 ---
 
 Seventy fucking seven!! Thats the lightest I have been in last 20 years or so! 

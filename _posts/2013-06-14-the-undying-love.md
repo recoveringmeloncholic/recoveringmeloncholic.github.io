@@ -3,6 +3,7 @@ layout: post
 title: "The undying love"
 date: 2013-06-14 08:43:00 -0000
 image: assets/images/archive/2013-06-14-the-undying-love.jpg
+visibility: public
 ---
 
 It's been years. It wasn't long back that I'd often find myself searching for words and pictures to pen down the array of strong emotions. She's probably cured me. For a long time I honestly believed that I was sick. That I suffered from depression. Day after day I would spiral down a rabbit hole of pointless sadness. Mostly figment of my imagination. But for last three years that we have been together all of that has just vanished from my life. I do not have time for petty self pity, for fake depression. I am content and happy. And I know she is the magical source of all of this.

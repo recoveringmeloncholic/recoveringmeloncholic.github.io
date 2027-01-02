@@ -3,6 +3,7 @@ layout: post
 title: "Atomic Sauce"
 date: 2005-08-05 18:00:00 -0000
 image: assets/images/atomicsauce.png
+visibility: public
 ---
 
 Sometimes it's atomic life with saucy moments,  

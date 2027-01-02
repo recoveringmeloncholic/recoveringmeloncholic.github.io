@@ -3,6 +3,7 @@ layout: post
 title: "A Good Thing"
 date: 2025-10-24 15:00:00 -0000
 image: assets/images/a-good-thing.jpg
+visibility: public
 ---
 
 We have parted ways for a while now. I understand I forced that upon us, so it is understandable there must be some resentment to it. I can also imagine her saying something like "<i>I won't give anyone else in my life this much power to have that level of control on me</i>", but I believe, the process must have required getting as far away from me as possible. I have an appreciation of it and some perspective. So nothing is shocking here. 

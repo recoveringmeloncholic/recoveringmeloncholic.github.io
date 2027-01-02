@@ -3,6 +3,7 @@ layout: post
 title: "Hope that died in vain!"
 date: 2006-05-18 01:39:00 -0000
 image: assets/images/archive/2006-05-18-hope-that-died-in-vain.jpg
+visibility: public
 ---
 
 "I have no regrets, and yet it's time to forget..."

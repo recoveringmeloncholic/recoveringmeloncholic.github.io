@@ -3,6 +3,7 @@ layout: post
 title: "Aftershocks"
 date: 2024-02-01 15:10:48 -0000
 image: assets/images/aftershocks.jpg
+visibility: public
 ---
 
 I was going about my business as usual. Mind galloping through the fields of memories and then suddenly I stumbled on this realisation that talking to myself constantly in my head was such a usual part of my life for so many years. The anxiety to tell or share something with a real person didn't even exist. My usual routine was to do celebratory cheers and sullen whispers in my head and move on.

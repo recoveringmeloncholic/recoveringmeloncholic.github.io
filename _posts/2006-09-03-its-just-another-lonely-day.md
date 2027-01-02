@@ -3,6 +3,7 @@ layout: post
 title: "It's just another lonely day..."
 date: 2006-09-03 07:00:00 -0000
 image: assets/images/archive/2006-09-03-its-just-another-lonely-day.jpg
+visibility: public
 ---
 
 [*Photo Picked up from : Flickr - By Alissa Faerie*](http://flickr.com/photos/39672131@N00/118289587/)

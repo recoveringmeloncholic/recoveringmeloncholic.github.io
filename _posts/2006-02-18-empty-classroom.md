@@ -3,6 +3,7 @@ layout: post
 title: "Empty classroom..."
 date: 2006-02-18 00:05:00 -0000
 image: assets/images/archive/2006-02-18-empty-classroom.jpg
+visibility: public
 ---
 
 I couldn't believe my ears. I was going to meet her in person. 6 damn frigging years! Have always imagined how she'd look like, what she'd think of me? What will I say. Will I actually say anything? And other numerous questions...They were all over me.  

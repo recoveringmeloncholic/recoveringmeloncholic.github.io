@@ -3,6 +3,7 @@ layout: post
 title: "Phone Call"
 date: 2026-09-04 8:00:00 -0000
 image: assets/images/2026-09-04-phone-call.png
+visibility: public
 ---
 
 It was so long ago now, and I want to set this memory down before it fades for good. We had both landed jobs, she and her friend starting theirs together, and since their start date came before mine, I offered to drop them to the new office in my car. Naive, and every bit the overprotective friend, I walked in and sat with them in the waiting lounge until their names were called, before slipping out. We were unofficially dating for close to a year back then, unofficial because she already had an official boyfriend (I still can't quite explain how I talked myself into that one). The second day she came back from office, she told me she'd been offered a transfer to another city, and had taken it. I was surprised. I thought things were going well between us. She said long distance happened to everyone, that it would come naturally to us. We were only six hours apart, after all.

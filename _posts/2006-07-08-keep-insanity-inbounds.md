@@ -3,6 +3,7 @@ layout: post
 title: "Keep insanity inbounds..."
 date: 2006-07-08 22:53:00 -0000
 image: assets/images/archive/2006-07-08-keep-insanity-inbounds.jpg
+visibility: public
 ---
 
 Keep insanity inbounds!  

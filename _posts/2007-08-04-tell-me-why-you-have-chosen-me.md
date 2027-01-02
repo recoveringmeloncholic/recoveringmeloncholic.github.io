@@ -3,6 +3,7 @@ layout: post
 title: "Tell me why you have chosen me?"
 date: 2007-08-04 04:39:00 -0000
 image: assets/images/archive/2007-08-04-tell-me-why-you-have-chosen-me.jpg
+visibility: public
 ---
 
 And it's a dream. Or maybe it's not. It's so hard to differentiate anyway. In between stepping out of dream world and stepping back into it; you live reality somewhere in between. And yet you stay so oblivious to it. But I guess, the reality marks it's presence with the depressing lurch and free fall feeling that it brings. And before the blood in your veins succumbs to the ultimate tact of depression; illusions recoil the feeling and pull you up.

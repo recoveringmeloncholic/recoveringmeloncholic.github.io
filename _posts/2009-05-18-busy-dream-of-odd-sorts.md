@@ -3,6 +3,7 @@ layout: post
 title: "A busy dream of odd sorts"
 date: 2009-05-18 19:37:00 -0000
 image: assets/images/archive/2009-05-18-busy-dream-of-odd-sorts.jpg
+visibility: public
 ---
 
 It's a hazy feeling sort of now. The dream has passed away and I really remember only bits and pieces. There were too many of them intermingled. But I'll try to recall whatever I can and will document here.

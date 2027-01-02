@@ -3,6 +3,7 @@ layout: post
 title: "Do not go gentle in good night"
 date: 2024-01-12 16:25:24 -0000
 image: assets/images/interstellr-bw.jpg
+visibility: public
 ---
 
 Something to remember when you are lost in the darkness of the night.

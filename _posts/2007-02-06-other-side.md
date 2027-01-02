@@ -3,6 +3,7 @@ layout: post
 title: "The other side..."
 date: 2007-02-06 21:25:00 -0000
 image: assets/images/archive/2007-02-06-other-side.jpg
+visibility: public
 ---
 
 Thriving on self medication  

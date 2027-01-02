@@ -3,6 +3,7 @@ layout: post
 title: "Heisenberg’s Uncertainty"
 date: 2026-09-12 2:00:00 -0000
 image: assets/images/2026-09-12-heisenberg-uncertainty.png
+visibility: public
 ---
 
 The Heisenberg’s Uncertainty Principle argues and sets limits on our ability to simultaneously know certain properties of a particle, like position and momentum. I think this remains true for feelings as well. To understand the true nature of how you feel about something or someone, you must reflect and observe the feelings. The mere act of reflection changes the feeling themselves. 

@@ -3,6 +3,7 @@ layout: post
 title: "Control the Delete! ;)"
 date: 2006-05-21 20:05:00 -0000
 image: assets/images/archive/2006-05-21-control-delete.jpg
+visibility: public
 ---
 
 It's a scary day. I have messed up work at office big time and now I am scared. Or on second thoughts, am I? I mean, I get this mixed feeling of "worry" and "what-the-fuck? Who cares"?  
